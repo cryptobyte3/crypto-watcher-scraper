@@ -5,10 +5,10 @@
   "author": "DexHonsa <dexhonsa@hotmail.com>",
   "private": true,
   "scripts": {
-    "dev": "webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
-    "start": "npm run dev",
+    "dev": "node init && webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
+    "start": "node init && npm run dev",
     "lint": "eslint --ext .js,.vue src",
-    "build": "node build/build.js"
+    "build": "node init && node build/build.js"
   },
   "dependencies": {
     "axios": "^0.17.1",
